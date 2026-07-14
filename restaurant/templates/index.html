@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Little Lemon Restaurant</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #fffefa; color: #333; }
+        header { background: #495e57; color: #f4ce14; padding: 20px 40px; }
+        header h1 { margin: 0; }
+        main { padding: 40px; max-width: 800px; margin: 0 auto; }
+        .card { background: #f4f4f4; border-radius: 8px; padding: 20px; margin-bottom: 20px; }
+        code { background: #eee; padding: 2px 6px; border-radius: 4px; }
+        footer { text-align: center; padding: 20px; color: #777; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Little Lemon Restaurant</h1>
+        <p>Chicago's family-owned Mediterranean restaurant</p>
+    </header>
+    <main>
+        <div class="card">
+            <h2>Welcome</h2>
+            <p>This page is served as static HTML content by Django, as part of the Little Lemon
+               back-end capstone project.</p>
+        </div>
+        <div class="card">
+            <h2>API Endpoints</h2>
+            <ul>
+                <li><code>GET/POST /api/menu-items/</code> — list or create menu items</li>
+                <li><code>GET/PUT/DELETE /api/menu-items/&lt;id&gt;/</code> — retrieve, update, or delete a menu item</li>
+                <li><code>GET/POST /api/bookings/</code> — list or create table bookings</li>
+                <li><code>GET/PUT/DELETE /api/bookings/&lt;id&gt;/</code> — retrieve, update, or delete a booking</li>
+                <li><code>POST /api/users/register/</code> — register a new user</li>
+                <li><code>POST /api/users/login/</code> — obtain an auth token</li>
+            </ul>
+        </div>
+    </main>
+    <footer>&copy; Little Lemon</footer>
+</body>
+</html>
